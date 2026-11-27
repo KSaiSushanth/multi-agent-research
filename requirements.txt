@@ -1,0 +1,12 @@
+# Multi-Agent Research System — dependencies
+# Python 3.10+
+
+crewai>=1.15.0          # agent roles, tasks and crew orchestration
+litellm>=1.70.0         # provider routing for CrewAI's LLM class
+groq>=0.30.0            # Groq SDK (default provider)
+google-genai>=2.0.0     # optional Gemini provider (LLM_PROVIDER=gemini)
+ddgs>=9.0.0             # DuckDuckGo web search
+requests>=2.32.0        # page retrieval
+trafilatura>=2.0.0      # article content + metadata extraction
+streamlit>=1.40.0       # web interface
+python-dotenv>=1.0.0    # environment configuration
